@@ -1,4 +1,4 @@
-// Prodigo_o — interações do site
+// Dev.wrk — interações do site
 
 const WHATSAPP = '5592992120062';
 
@@ -75,7 +75,7 @@ form.addEventListener('submit', e => {
   const empresa = (d.get('empresa') || '').trim();
   const servicos = d.getAll('servico');
   const linhas = [
-    `Olá! Vim pelo site da Prodigo_o.`,
+    `Olá! Vim pelo site da Dev.wrk.`,
     ``,
     `*Nome:* ${nome}`,
     empresa ? `*Empresa/projeto:* ${empresa}` : null,
